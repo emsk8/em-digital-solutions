@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Automatización de procesos, aplicaciones web e integraciones API para pequeñas empresas.">
+<title>EM Digital Solutions | Automatización y desarrollo web</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--panel2:#172239;--text:#f3f6fc;--muted:#aab6ca;--line:#283650;--accent:#75e0bd;--accent2:#8bb8ff;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1a2b47 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#0b1020df;backdrop-filter:blur(14px);border-bottom:1px solid #283650}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.08em;font-size:14px}.brand span{color:var(--accent)}
+nav{display:flex;gap:24px;align-items:center;color:var(--muted);font-size:14px}nav a:hover{color:var(--text)}
+.lang{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:8px 12px;border-radius:999px;cursor:pointer}
+.hero{padding:100px 0 82px;display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-.045em;margin:18px 0 22px;max-width:760px}
+.lead{font-size:19px;color:var(--muted);max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:12px;font-weight:750;border:1px solid var(--line);background:var(--panel);transition:.2s}
+.btn.primary{background:var(--accent);color:#071610;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+.hero-card{background:linear-gradient(145deg,#182742,#10192b);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 25px 80px #0005}
+.hero-card .orb{height:150px;border-radius:18px;background:radial-gradient(circle at 70% 30%,#75e0bd88,transparent 28%),linear-gradient(135deg,#243d5c,#111a2b);display:flex;align-items:center;justify-content:center;font-size:52px;margin-bottom:22px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.chip{font-size:12px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+section{padding:76px 0;border-top:1px solid #202d43}.section-head{max-width:680px;margin-bottom:34px}h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.035em;line-height:1.12;margin:10px 0 14px}.sub{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,var(--panel),#10182a);border:1px solid var(--line);border-radius:18px;padding:24px}.icon{width:42px;height:42px;border-radius:12px;background:#75e0bd18;color:var(--accent);display:grid;place-items:center;font-size:20px;margin-bottom:18px}.card h3{margin:0 0 8px;font-size:19px}.card p,.card li{color:var(--muted);font-size:14px}.card ul{padding-left:18px;margin-bottom:0}
+.project{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;background:linear-gradient(145deg,#17253d,#10192b);border:1px solid var(--line);border-radius:24px;padding:30px}
+.project-visual{min-height:300px;border-radius:18px;background:radial-gradient(circle at 30% 20%,#75e0bd55,transparent 30%),linear-gradient(145deg,#263d5b,#111a2b);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px}
+.project-visual strong{font-size:30px;line-height:1.1}.project ul{color:var(--muted);padding-left:20px}.note{font-size:12px;color:#91a0b8;margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:2px solid var(--accent);padding:18px 14px 0}.step b{color:var(--accent);font-size:13px}.step h3{font-size:17px;margin:8px 0}.step p{font-size:14px;color:var(--muted);margin:0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;background:linear-gradient(120deg,#183149,#121b2e);border:1px solid var(--line);border-radius:24px;padding:34px}
+.contact-box{background:#0c1424;border:1px solid var(--line);padding:20px;border-radius:16px}
+footer{padding:30px 0;color:#8290a8;font-size:13px}
+.mobile-menu{display:none}
+@media(max-width:800px){nav{gap:12px}.hero{grid-template-columns:1fr;padding:70px 0 60px;gap:30px}.grid{grid-template-columns:1fr 1fr}.project{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}.nav{height:66px}nav a{display:none}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero-card{padding:18px}section{padding:58px 0}.contact{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#inicio">EM <span>·</span> DIGITAL SOLUTIONS</a>
+  <nav><a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a><a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a><a href="#proceso" data-es="Proceso" data-en="Process">Proceso</a><a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a></nav>
+  <button class="lang" id="lang" type="button">EN</button>
+</div></header>
+<main>
+<div class="wrap hero" id="inicio">
+  <div>
+    <div class="eyebrow" data-es="Desarrollo · Automatización · Integración" data-en="Development · Automation · Integration">Desarrollo · Automatización · Integración</div>
+    <h1 data-es="Menos tareas manuales. Más tiempo para hacer crecer tu negocio." data-en="Less manual work. More time to grow your business.">Menos tareas manuales. Más tiempo para hacer crecer tu negocio.</h1>
+    <p class="lead" data-es="Creo automatizaciones, aplicaciones web e integraciones a medida para simplificar operaciones y resolver problemas reales de pequeñas empresas." data-en="I build custom automations, web applications, and integrations that simplify operations and solve real problems for small businesses.">Creo automatizaciones, aplicaciones web e integraciones a medida para simplificar operaciones y resolver problemas reales de pequeñas empresas.</p>
+    <div class="actions"><a class="btn primary" href="#contacto" data-es="Hablemos de tu proyecto" data-en="Let's discuss your project">Hablemos de tu proyecto</a><a class="btn" href="#proyectos" data-es="Ver proyecto destacado" data-en="View featured project">Ver proyecto destacado</a></div>
+  </div>
+  <aside class="hero-card"><div class="orb">⌘</div><div class="eyebrow" data-es="Soluciones prácticas para negocios" data-en="Practical business solutions">Soluciones prácticas para negocios</div><h3 data-es="Tecnología útil, diseñada para tu operación." data-en="Useful technology, designed around your workflow.">Tecnología útil, diseñada para tu operación.</h3><p class="sub" data-es="Desde automatizar una planilla hasta conectar herramientas mediante APIs." data-en="From automating a spreadsheet to connecting tools through APIs.">Desde automatizar una planilla hasta conectar herramientas mediante APIs.</p><div class="chips"><span class="chip">JavaScript</span><span class="chip">Apps Script</span><span class="chip">Google Sheets</span><span class="chip">APIs</span><span class="chip">Web Apps</span></div></aside>
+</div>
+<section id="servicios"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-es="Servicios" data-en="Services">Servicios</div><h2 data-es="Soluciones digitales para el trabajo diario." data-en="Digital solutions for everyday work.">Soluciones digitales para el trabajo diario.</h2><p class="sub" data-es="Alcance y presupuesto se definen según tus procesos, herramientas y objetivos." data-en="Scope and pricing are defined around your workflows, tools, and goals.">Alcance y presupuesto se definen según tus procesos, herramientas y objetivos.</p></div>
+  <div class="grid">
+    <article class="card"><div class="icon">↻</div><h3 data-es="Automatización de procesos" data-en="Process automation">Automatización de procesos</h3><p data-es="Elimina tareas repetitivas y conecta formularios, hojas de cálculo y reportes." data-en="Reduce repetitive tasks and connect forms, spreadsheets, and reports.">Elimina tareas repetitivas y conecta formularios, hojas de cálculo y reportes.</p><ul><li>Google Apps Script</li><li>Google Sheets</li><li>Alertas y reportes</li></ul></article>
+    <article class="card"><div class="icon">▣</div><h3 data-es="Aplicaciones web" data-en="Web applications">Aplicaciones web</h3><p data-es="Herramientas web personalizadas para administrar información y operaciones." data-en="Custom web tools to manage information and operations.">Herramientas web personalizadas para administrar información y operaciones.</p><ul><li>Paneles administrativos</li><li>Formularios y registros</li><li>Interfaces adaptables</li></ul></article>
+    <article class="card"><div class="icon">⌁</div><h3 data-es="Integraciones API" data-en="API integrations">Integraciones API</h3><p data-es="Conecta plataformas y automatiza el intercambio de información entre servicios." data-en="Connect platforms and automate information exchange between services.">Conecta plataformas y automatiza el intercambio de información entre servicios.</p><ul><li>APIs y webhooks</li><li>WhatsApp Business Platform</li><li>Flujos de notificación</li></ul></article>
+  </div>
+</div></section>
+<section id="proyectos"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-es="Proyecto destacado" data-en="Featured project">Proyecto destacado</div><h2 data-es="Experiencia aplicada a un negocio real." data-en="Practical experience built for a real business.">Experiencia aplicada a un negocio real.</h2></div>
+  <div class="project"><div class="project-visual"><strong>NAPAS<br>LOYALTY CLUB</strong></div><div><div class="eyebrow">Case study · Customer loyalty</div><h3 style="font-size:26px;margin:10px 0" data-es="Sistema de membresía y fidelización" data-en="Membership and loyalty system">Sistema de membresía y fidelización</h3><p class="sub" data-es="Desarrollo de una aplicación de membresía para centralizar clientes, compras, puntos y beneficios de un negocio." data-en="A custom membership application designed to centralize customers, purchases, points, and business rewards.">Desarrollo de una aplicación de membresía para centralizar clientes, compras, puntos y beneficios de un negocio.</p><ul><li data-es="Acceso de socios mediante número telefónico y verificación OTP por WhatsApp." data-en="Member access using phone numbers and WhatsApp OTP verification.">Acceso de socios mediante número telefónico y verificación OTP por WhatsApp.</li><li data-es="Registro de membresías, compras y movimientos de puntos." data-en="Membership, purchase, and loyalty point transaction records.">Registro de membresías, compras y movimientos de puntos.</li><li data-es="Gestión de beneficios y validación mensual." data-en="Benefits management and monthly validation.">Gestión de beneficios y validación mensual.</li><li data-es="Integración con una aplicación web y Google Sheets." data-en="Integration with a web application and Google Sheets.">Integración con una aplicación web y Google Sheets.</li></ul><div class="chips"><span class="chip">Google Apps Script</span><span class="chip">JavaScript</span><span class="chip">HTML/CSS</span><span class="chip">WhatsApp Cloud API</span><span class="chip">Google Sheets</span></div><p class="note" data-es="Proyecto desarrollado para un negocio propio. Los datos privados y credenciales no se publican. Las funcionalidades se describen según su implementación; no se presentan métricas comerciales no verificadas." data-en="Built for an owner-operated business. Private data and credentials are not disclosed. Features are described based on implementation; no unverified business metrics are claimed.">Proyecto desarrollado para un negocio propio. Los datos privados y credenciales no se publican. Las funcionalidades se describen según su implementación; no se presentan métricas comerciales no verificadas.</p></div></div>
+</div></section>
+<section id="proceso"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-es="Cómo trabajo" data-en="How I work">Cómo trabajo</div><h2 data-es="Un proceso claro, de principio a fin." data-en="A clear process, from start to finish.">Un proceso claro, de principio a fin.</h2></div>
+  <div class="steps">
+    <div class="step"><b>01</b><h3 data-es="Entender" data-en="Understand">Entender</h3><p data-es="Revisamos el problema, el proceso actual y el resultado esperado." data-en="We review the problem, current workflow, and desired outcome.">Revisamos el problema, el proceso actual y el resultado esperado.</p></div>
+    <div class="step"><b>02</b><h3 data-es="Proponer" data-en="Plan">Proponer</h3><p data-es="Defino alcance, entregables, plazos y presupuesto antes de comenzar." data-en="I define scope, deliverables, timeline, and budget before starting.">Defino alcance, entregables, plazos y presupuesto antes de comenzar.</p></div>
+    <div class="step"><b>03</b><h3 data-es="Desarrollar" data-en="Build">Desarrollar</h3><p data-es="Construyo y pruebo la solución con revisiones durante el proyecto." data-en="I build and test the solution, with reviews during the project.">Construyo y pruebo la solución con revisiones durante el proyecto.</p></div>
+    <div class="step"><b>04</b><h3 data-es="Entregar" data-en="Deliver">Entregar</h3><p data-es="Entrego la solución y explico cómo utilizarla y mantenerla." data-en="I deliver the solution and explain how to use and maintain it.">Entrego la solución y explico cómo utilizarla y mantenerla.</p></div>
+  </div>
+</div></section>
+<section id="contacto"><div class="wrap contact">
+  <div><div class="eyebrow" data-es="Contacto" data-en="Contact">Contacto</div><h2 data-es="¿Qué proceso te gustaría simplificar?" data-en="What process would you like to simplify?">¿Qué proceso te gustaría simplificar?</h2><p class="sub" data-es="Cuéntame qué necesitas. Podemos revisar tu idea y definir una solución realista." data-en="Tell me what you need. We can review your idea and define a practical solution.">Cuéntame qué necesitas. Podemos revisar tu idea y definir una solución realista.</p></div>
+  <div class="contact-box"><h3 data-es="Conversemos sobre tu proyecto" data-en="Let's talk about your project">Conversemos sobre tu proyecto</h3><p class="sub" data-es="Completa el correo con una breve descripción de tu necesidad." data-en="Start an email with a brief description of your needs.">Completa el correo con una breve descripción de tu necesidad.</p><a class="btn primary" id="emailLink" href="mailto:TU_CORREO@EJEMPLO.COM?subject=Consulta%20de%20proyecto" data-es="Enviar consulta por correo" data-en="Send an email inquiry">Enviar consulta por correo</a><p class="note" data-es="Antes de publicar, reemplaza TU_CORREO@EJEMPLO.COM por tu dirección profesional." data-en="Before publishing, replace TU_CORREO@EJEMPLO.COM with your professional email address.">Antes de publicar, reemplaza TU_CORREO@EJEMPLO.COM por tu dirección profesional.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> EM Digital Solutions · <span data-es="Desarrollo y automatización" data-en="Development and automation">Desarrollo y automatización</span></div></footer>
+<script>
+const btn=document.getElementById('lang');let language='es';
+btn.addEventListener('click',()=>{language=language==='es'?'en':'es';document.documentElement.lang=language;btn.textContent=language==='es'?'EN':'ES';document.querySelectorAll('[data-es][data-en]').forEach(el=>el.textContent=el.dataset[language]);document.title=language==='es'?'EM Digital Solutions | Automatización y desarrollo web':'EM Digital Solutions | Automation and web development';});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
